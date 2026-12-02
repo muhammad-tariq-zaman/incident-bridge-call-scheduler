@@ -1,0 +1,7 @@
+[
+  {"name": "Ayesha", "role": "network", "shift_start": "08:00", "shift_end": "16:00"},
+  {"name": "Bilal", "role": "on-call", "shift_start": "09:00", "shift_end": "17:00"},
+  {"name": "Chen", "role": "applications", "shift_start": "09:00", "shift_end": "17:00"},
+  {"name": "Dana", "role": "desktop", "shift_start": "08:00", "shift_end": "12:00"},
+  {"name": "Elena", "role": "database", "shift_start": "13:00", "shift_end": "21:00"}
+]
